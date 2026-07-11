@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Kebudayaan Melayu Riau</title>
+  <meta name="description" content="Portofolio digital kebudayaan Melayu Riau — sejarah, adat istiadat, kuliner, pakaian adat, rumah adat, seni, dan nilai kehidupan masyarakat Riau.">
+
+  <!-- Google Fonts: Playfair Display (display) & Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (ikon) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="icon" type="image/png" href="assets/images/logo-riau.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__sail">
+      <div class="loader__mast"></div>
+      <div class="loader__canvas"></div>
+    </div>
+    <p class="loader__text">Melayarkan Budaya Riau…</p>
+  </div>
+
+  <!-- ============ HEADER & NAVBAR ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#beranda" class="brand">
+        <img src="assets/images/logo-riau.png" alt="Lambang Provinsi Riau" class="brand__logo">
+        <span class="brand__text">
+          <strong>Melayu Riau</strong>
+          <small>Portofolio Kebudayaan</small>
+        </span>
+      </a>
+
+      <nav class="navbar" id="navbar">
+        <ul class="navbar__list">
+          <li><a href="#beranda" class="nav-link active-link">Beranda</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#budaya" class="nav-link">Budaya</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#fakta" class="nav-link">Fakta</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="beranda">
+      <div class="hero__ornament" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content" data-reveal>
+          <span class="eyebrow"><i class="fa-solid fa-water"></i> Negeri Segantang Lada</span>
+          <h1 class="hero__title">
+            <span id="typedTitle"></span><span class="cursor" aria-hidden="true">|</span>
+          </h1>
+          <p class="hero__desc">
+            Lestarikan budaya Melayu sebagai warisan yang kaya akan sejarah, adat istiadat, kuliner,
+            pakaian adat, rumah adat, seni, dan nilai kehidupan masyarakat Riau.
+          </p>
+          <div class="hero__actions">
+            <a href="#budaya" class="btn btn--primary">Jelajahi Budaya</a>
+            <a href="#kontak" class="btn btn--ghost">Hubungi Kami</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="hero__badge float">
+            <img src="assets/images/logo-riau.png" alt="Lambang Riau — perahu layar, bunga kapas dan rantai" class="hero__badge-img">
+          </div>
+          <svg class="hero__sail-deco" viewBox="0 0 200 200" aria-hidden="true">
+            <polygon points="100,10 100,150 30,150" fill="rgba(255,215,0,0.12)"/>
+            <polygon points="100,10 100,150 170,150" fill="rgba(255,255,255,0.10)"/>
+          </svg>
+        </div>
+      </div>
+      <a href="#tentang" class="scroll-cue" aria-label="Gulir ke bawah"><i class="fa-solid fa-chevron-down"></i></a>
+    </section>
+
+    <!-- ============ TENTANG SECTION ============ -->
+    <section class="tentang" id="tentang">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-kicker">01 — Mengenal Lebih Dekat</span>
+          <h2 class="section-title">Tentang Melayu Riau</h2>
+          <p class="section-sub">Riau dijuluki "Negeri Segantang Lada" — bumi yang dari dahulu menjadi pusat peradaban, perdagangan, dan kesusastraan Melayu di pesisir timur Sumatra.</p>
+        </header>
+
+        <div class="card-grid card-grid--4">
+          <article class="info-card" data-reveal>
+            <div class="info-card__icon"><i class="fa-solid fa-scroll"></i></div>
+            <h3>Sejarah Melayu Riau</h3>
+            <p>Riau merupakan salah satu pusat Kesultanan Melayu tertua di Nusantara, mulai dari Kerajaan Siak Sri Indrapura hingga Kerajaan Riau-Lingga. Sungai Siak dan Sungai Kampar menjadi jalur perdagangan rempah dan pertukaran budaya sejak berabad silam, menjadikan Riau simpul penting jalur pelayaran selat Malaka.</p>
+          </article>
+          <article class="info-card" data-reveal>
+            <div class="info-card__icon"><i class="fa-solid fa-hands-praying"></i></div>
+            <h3>Adat Istiadat</h3>
+            <p>Masyarakat Melayu Riau menjunjung tinggi ungkapan "Adat bersendi syarak, syarak bersendi Kitabullah", yang menempatkan nilai-nilai Islam sebagai landasan tata krama, upacara adat, hingga penyelesaian sengketa melalui musyawarah para tetua dan pemangku adat.</p>
+          </article>
+          <article class="info-card" data-reveal>
+            <div class="info-card__icon"><i class="fa-solid fa-compass"></i></div>
+            <h3>Filosofi Melayu</h3>
+            <p>Falsafah "Berat sama dipikul, ringan sama dijinjing" mencerminkan semangat gotong royong. Petuah, pantun, dan gurindam menjadi wadah menyampaikan nasihat hidup, kesantunan berbahasa, serta penghormatan terhadap alam dan sesama.</p>
+          </article>
+          <article class="info-card" data-reveal>
+            <div class="info-card__icon"><i class="fa-solid fa-seedling"></i></div>
+            <h3>Nilai &amp; Perkembangan Budaya</h3>
+            <p>Di tengah modernisasi industri migas dan perkebunan, generasi muda Riau terus menghidupkan seni tari, tenun, dan sastra Melayu melalui festival budaya, sanggar seni, serta muatan lokal di sekolah demi menjaga identitas jati diri Melayu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BUDAYA SECTION ============ -->
+    <section class="budaya" id="budaya">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-kicker">02 — Khazanah Warisan</span>
+          <h2 class="section-title">Ragam Budaya Melayu Riau</h2>
+          <p class="section-sub">Dari dapur, lemari pakaian, hingga panggung seni — jelajahi kekayaan budaya yang diwariskan turun-temurun.</p>
+        </header>
+
+        <!-- Filter kategori -->
+        <div class="budaya__filter" data-reveal role="tablist" aria-label="Filter kategori budaya">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="makanan">Makanan</button>
+          <button class="filter-btn" data-filter="pakaian">Pakaian</button>
+          <button class="filter-btn" data-filter="rumah">Rumah Adat</button>
+          <button class="filter-btn" data-filter="tarian">Tarian</button>
+          <button class="filter-btn" data-filter="musik">Alat Musik</button>
+          <button class="filter-btn" data-filter="senjata">Senjata</button>
+        </div>
+
+        <div class="card-grid card-grid--3" id="budayaGrid">
+          <!-- Kartu budaya di-generate oleh js/script.js dari data agar mudah dikelola -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERI SECTION ============ -->
+    <section class="galeri" id="galeri">
+      <div class="container">
+        <header class="section-head section-head--light" data-reveal>
+          <span class="section-kicker">03 — Album Visual</span>
+          <h2 class="section-title">Galeri Budaya</h2>
+          <p class="section-sub">Klik gambar untuk melihat dalam ukuran penuh.</p>
+        </header>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Item galeri di-generate oleh js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+      <figure class="lightbox__figure">
+        <img src="" alt="" id="lightboxImg">
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- ============ FAKTA MENARIK SECTION ============ -->
+    <section class="fakta" id="fakta">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-kicker">04 — Tahukah Anda?</span>
+          <h2 class="section-title">Fakta Menarik Melayu Riau</h2>
+        </header>
+
+        <div class="card-grid card-grid--4">
+          <article class="fakta-card" data-reveal>
+            <i class="fa-solid fa-book-open"></i>
+            <h3>Akar Bahasa Indonesia</h3>
+            <p>Bahasa Melayu Riau menjadi salah satu cikal bakal utama Bahasa Indonesia yang ditetapkan pada Sumpah Pemuda 1928.</p>
+          </article>
+          <article class="fakta-card" data-reveal>
+            <i class="fa-solid fa-water"></i>
+            <h3>Julukan Segantang Lada</h3>
+            <p>Riau dijuluki "Negeri Segantang Lada" karena sejarah panjangnya sebagai pusat perdagangan rempah di jalur Selat Malaka.</p>
+          </article>
+          <article class="fakta-card" data-reveal>
+            <i class="fa-solid fa-mosque"></i>
+            <h3>Pulau Penyengat</h3>
+            <p>Pulau Penyengat di Kepulauan Riau pernah menjadi pusat intelektual Melayu, tempat lahirnya Gurindam Dua Belas karya Raja Ali Haji.</p>
+          </article>
+          <article class="fakta-card" data-reveal>
+            <i class="fa-solid fa-ship"></i>
+            <h3>Makna Lambang Riau</h3>
+            <p>Perahu layar pada lambang Provinsi Riau melambangkan semangat merantau dan keberanian masyarakat Melayu mengarungi lautan.</p>
+          </article>
+          <article class="fakta-card" data-reveal>
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Kuliner Sagu</h3>
+            <p>Sagu menjadi bahan pangan pokok masyarakat pesisir Riau selama berabad-abad, jauh sebelum beras menjadi makanan utama.</p>
+          </article>
+          <article class="fakta-card" data-reveal>
+            <i class="fa-solid fa-users"></i>
+            <h3>Pacu Jalur</h3>
+            <p>Festival Pacu Jalur di Kuantan Singingi menampilkan perahu balap sepanjang lebih dari 25 meter yang didayung puluhan pendayung sekaligus.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK SECTION ============ -->
+    <section class="kontak" id="kontak">
+      <div class="container kontak__inner">
+        <header class="section-head section-head--light" data-reveal>
+          <span class="section-kicker">05 — Mari Terhubung</span>
+          <h2 class="section-title">Hubungi Kami</h2>
+          <p class="section-sub">Punya pertanyaan, masukan, atau ingin berkolaborasi melestarikan budaya Melayu Riau? Kirimkan pesan Anda.</p>
+        </header>
+
+        <form class="kontak-form" id="kontakForm" novalidate data-reveal>
+          <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama lengkap Anda">
+            <span class="form-error" id="errNama"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com">
+            <span class="form-error" id="errEmail"></span>
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+            <span class="form-error" id="errPesan"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">
+            <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+          </button>
+          <p class="form-success" id="formSuccess" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-riau.png" alt="Lambang Provinsi Riau" class="footer-brand__logo">
+        <div>
+          <strong>Portofolio Kebudayaan Melayu Riau</strong>
+          <p>Melestarikan warisan budaya Melayu untuk generasi mendatang.</p>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>Hak Cipta &copy; 2026 Portofolio Kebudayaan Melayu Riau. Seluruh hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
